@@ -8,6 +8,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class Client {
     public static void main(String[] args) {
         SpringApplication.run(SolidPrinciplesApplication.class, args);
+        //Behavioural Design Pattern
         //Strategy design pattern is used when we have multiple algorithms for a specific task
         // & client decides the actual implementation to be used during runtime.
 
